@@ -97,5 +97,5 @@ is at [lorenzocolombani.com/background](https://lorenzocolombani.com/background/
 - **Entity document:** [github.com/LorenzoColombani/lorenzo-colombani](https://github.com/LorenzoColombani/lorenzo-colombani)
 - **Contact:** lorenzo.colombani@live.fr
 - **Roles:** Board Member, Wharton Alumni AI Studio (2025–2026) · Senior Instructor, Getting
-  More (one of three globally) · Community lead, Paris OpenAI Forum (2025–2026)
+  More (one of two globally) · Community lead, Paris OpenAI Forum (2025–2026)
   · Founder, Make Working Fun (2022–2026)
