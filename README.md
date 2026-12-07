@@ -1,9 +1,9 @@
 # I make humans and machines intelligible to each other
 
-Designer & Developer · AI Enablement. I'm an AI product designer and developer: I
-help people learn to use AI, businesses put it into practice, and individuals and
-teams delegate work to automations and AI agents. For clients in France and
-internationally, online, in English or French.
+AI Enablement · AI Literacy Trainer & Developer. I'm an AI literacy trainer and
+developer: I help people learn to use AI, businesses put it into practice, and
+individuals and teams delegate work to automations and AI agents. Based in Paris,
+for clients in France and internationally, online, in English or French.
 
 Background in learning design (Chief Learning Officer at MCR Groupe, 50+
 training sessions), teaching at ESCP Business School, French law and court
