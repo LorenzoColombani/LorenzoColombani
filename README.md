@@ -1,20 +1,26 @@
-# I make humans and machines intelligible to each other
+# Lorenzo Colombani — Creative Technologist
 
-AI Enablement · AI Literacy Trainer & Developer. I'm an AI literacy trainer and
-developer: I help people learn to use AI, businesses put it into practice, and
-individuals and teams delegate work to automations and AI agents. Based in Paris,
-for clients in France and internationally, online, in English or French.
+I'm a Creative Technologist: I teach negotiation and AI, design workshops and
+make films and interactive websites. I combine creative thinking with technical
+know-how to imagine, design and build new products, tools and experiences.
 
-Background in learning design (Chief Learning Officer at MCR Groupe, 50+
-training sessions), teaching at ESCP Business School, French law and court
-mediation — which is why the products I build handle rules, incentives and trust.
+I've used Aristotle to explain databases, turned a classroom dispute into a mock
+trial, made a science-fiction film out of my CV, and built a website that
+teaches you to cast spells.
 
-When I build, I design the product and make the technical calls — architecture,
-stack, interactions — then direct AI coding tools that build to my spec. I
-review and test everything that ships. **Three ways to work together — learn to
-use AI, AI for businesses, automation and AI agents:
-[lorenzocolombani.com](https://lorenzocolombani.com).** The work below is in the
-[Showroom](https://lorenzocolombani.com/portfolio/).
+I draw on law, philosophy, psychology, negotiation and dispute resolution, and
+combine that background with technology, storytelling and art direction.
+Before this: Chief Learning Officer at MCR Groupe, where I designed 50 courses
+and trained 100 instructors; teaching at ESCP Business School; an LL.M. at the
+University of Pennsylvania as a Fulbright scholar; and the French bar
+qualification.
+
+When I build, I design the piece and direct AI coding tools to build it. I
+review and test everything that ships. **What I can help with — training, films
+and websites, AI coaching and tools, negotiation:
+[lorenzocolombani.com](https://lorenzocolombani.com).** The work below is in
+the [portfolio](https://lorenzocolombani.com/portfolio/). Available for
+employment and independent projects, from Paris, in English or French.
 
 ---
 
@@ -41,8 +47,9 @@ Smaller tools, free and live: [exam-pacer](https://lorenzocolombani.com/exam-pac
 [star-wars-decluttering](https://lorenzocolombani.com/star-wars-decluttering/).
 
 The tools I build with: my own Claude Code skills — among them a pipeline that turns a design book into a tested skill (Norman, Octalysis, the Laws of UX) — and Claude Code driven by voice, from [a ring on my finger](https://www.youtube.com/watch?v=uz1sQgzz27o).
-Everything else — the full background, publications, credentials —
-is at [lorenzocolombani.com/background](https://lorenzocolombani.com/background/).
+My background, dates and qualifications are on [my CV](https://lorenzocolombani.com/cv.html);
+publications and credentials with their sources are in the
+[entity document](https://github.com/LorenzoColombani/lorenzo-colombani).
 
 ---
 
@@ -90,7 +97,7 @@ is at [lorenzocolombani.com/background](https://lorenzocolombani.com/background/
 
 ## Elsewhere
 
-- **Site:** [lorenzocolombani.com](https://lorenzocolombani.com) — AI Enablement: learn to use AI, AI for businesses, automation and AI agents · [Showroom](https://lorenzocolombani.com/portfolio/)
+- **Site:** [lorenzocolombani.com](https://lorenzocolombani.com) — Creative Technologist: training, films and websites, AI coaching and tools, negotiation · [Portfolio](https://lorenzocolombani.com/portfolio/) · [CV](https://lorenzocolombani.com/cv.html)
 - **LinkedIn:** [linkedin.com/in/locolombani](https://www.linkedin.com/in/locolombani/)
 - **YouTube:** [youtube.com/@LorenzoColombani](https://www.youtube.com/@LorenzoColombani) — the OpenBots Next release, SaberLab, the voice rig, the Aristotle companion, the design-thinking lifehacks
 - **Work archive (2022–2026):** [makeworkingfun.com](https://www.makeworkingfun.com)
